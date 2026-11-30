@@ -74,26 +74,26 @@ return {
   --     end,
   --   },
   -- },
-  -- {
-  --   "catppuccin/nvim",
-  --   lazy = true,
-  --   name = "catppuccin",
-  --   priority = 1000,
-  --   opts = {
-  --     flavour = "frappe",
-  --     styles = {
-  --       comments = { "italic" },
-  --       keywords = {},
-  --       conditionals = {},
-  --     },
-  --     custom_highlights = function(colors)
-  --       return {
-  --         ["@variable.parameter"] = { fg = colors.maroon, style = { "italic" } },
-  --         ["@lsp.type.parameter"] = { fg = colors.maroon, style = { "italic" } },
-  --       }
-  --     end,
-  --   },
-  -- },
+  {
+    "catppuccin/nvim",
+    lazy = true,
+    name = "catppuccin",
+    priority = 1000,
+    opts = {
+      flavour = "frappe",
+      styles = {
+        comments = { "italic" },
+        keywords = {},
+        conditionals = {},
+      },
+      custom_highlights = function(colors)
+        return {
+          ["@variable.parameter"] = { fg = colors.maroon, style = { "italic" } },
+          ["@lsp.type.parameter"] = { fg = colors.maroon, style = { "italic" } },
+        }
+      end,
+    },
+  },
   -- {
   --   "folke/tokyonight.nvim",
   --   lazy = true,
@@ -113,7 +113,8 @@ return {
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "cyberdream",
+      colorscheme = "catppuccin",
+      italic_comments = true,
     },
   },
 }

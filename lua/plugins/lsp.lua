@@ -2,6 +2,11 @@ return {
   "neovim/nvim-lspconfig",
   opts = {
     inlay_hints = { enabled = false },
+    diagnostics = {
+      float = {
+        close_events = { "CursorMoved", "CursorMovedI", "InsertCharPre", "BufLeave", "WinScrolled" },
+      },
+    },
     setup = {
       rust_analyzer = function()
         return true
